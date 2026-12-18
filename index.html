@@ -61,13 +61,13 @@ body{font-family:Pretendard,-apple-system,"Apple SD Gothic Neo",sans-serif;color
  </nav>
  <nav class="c-links sns" aria-label="SNS">
   <a class="c-btn teal" href="https://www.instagram.com/macoto_japanese/" target="_blank" rel="noopener"><b>Instagram</b><small>@macoto_japanese</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></a>
-  <button class="c-btn kakao" type="button" id="kakao"><b>카카오톡 상담</b><small>ghwls516</small></button>
+  <button class="c-btn kakao" type="button" id="kakao"><b>카카오톡 상담</b><small>ID: ghwls516</small></button>
  </nav>
  <p class="c-foot">© macoto_japanese</p>
 </main>
 <script>
 (function(){
- var btn=document.getElementById('kakao'),m=btn.querySelector('small'),id='ghwls516',label=id,t;
+ var btn=document.getElementById('kakao'),m=btn.querySelector('small'),id='ghwls516',label='ID: '+id,t;
  function fallback(){
   try{var ta=document.createElement('textarea');ta.value=id;ta.setAttribute('readonly','');ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();ta.setSelectionRange(0,id.length);var ok=document.execCommand('copy');document.body.removeChild(ta);return ok}catch(e){return false}
  }
