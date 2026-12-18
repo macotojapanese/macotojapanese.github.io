@@ -7,87 +7,92 @@
 <meta name="description" content="장호진 선생님의 일본어 · YBM 신촌 기초 일본어 · JLPT">
 <meta property="og:title" content="macoto japanese · 장호진">
 <meta property="og:description" content="기초 일본어 · JLPT N4·N3 · YBM 신촌">
-<meta property="og:image" content="profile.png">
-<meta name="theme-color" content="#ffffff">
+<meta property="og:image" content="profile.jpg">
+<meta name="theme-color" content="#93c4bf">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Noto+Serif+KR:wght@500;600&display=swap">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
 <style>
-:root{--ink:#16171a;--sub:#8b8e96;--line:#ececef;--soft:#f5f5f7;--a1:#ffd6c9;--a2:#d9d3ff;--a3:#c8ecff}
+:root{--sage:#7da497;--sage-d:#6a9184;--soft:rgba(255,255,255,.8)}
 *{box-sizing:border-box;margin:0;padding:0}
-html,body{background:#fff}
-body{font-family:Pretendard,-apple-system,"Apple SD Gothic Neo",sans-serif;color:var(--ink);word-break:keep-all;-webkit-font-smoothing:antialiased;letter-spacing:-.02em;display:flex;justify-content:center;min-height:100svh}
-.wrap{width:100%;max-width:440px;padding-bottom:calc(40px + env(safe-area-inset-bottom))}
+html{background:#6f6a4c}
+body{font-family:Pretendard,-apple-system,"Apple SD Gothic Neo",sans-serif;color:#fff;word-break:keep-all;-webkit-font-smoothing:antialiased;letter-spacing:-.01em;min-height:100svh;display:flex;justify-content:center;
+ background:
+  radial-gradient(90% 40% at 85% 6%,rgba(150,205,200,.95),transparent 70%),
+  radial-gradient(80% 35% at 10% 26%,rgba(170,200,175,.9),transparent 70%),
+  radial-gradient(90% 30% at 30% 62%,rgba(226,201,138,.9),transparent 70%),
+  linear-gradient(180deg,#93c4bf 0%,#aec9a8 30%,#cdbf86 55%,#a98f63 78%,#6f6a4c 100%)}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:5;opacity:.18;mix-blend-mode:overlay;
+ background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.wrap{position:relative;width:100%;max-width:440px;padding-bottom:calc(44px + env(safe-area-inset-bottom));overflow:hidden}
 
-/* 커버 */
-.cover{position:relative;height:190px;background:
- radial-gradient(120% 140% at 0% 0%,var(--a1) 0%,transparent 55%),
- radial-gradient(120% 140% at 100% 10%,var(--a2) 0%,transparent 55%),
- radial-gradient(120% 120% at 60% 120%,var(--a3) 0%,transparent 60%),#fbf7f4;overflow:hidden}
-.cover .wm{position:absolute;left:22px;top:calc(22px + env(safe-area-inset-top));font-size:15px;font-weight:800;letter-spacing:.02em}
-.cover .wm span{font-weight:500;opacity:.55;margin-left:2px}
-.cover .kana{position:absolute;right:-10px;bottom:-34px;font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;font-size:118px;font-weight:800;color:#fff;opacity:.55;letter-spacing:-.02em;line-height:1}
+.bar{position:relative;z-index:3;display:flex;align-items:center;justify-content:space-between;padding:calc(20px + env(safe-area-inset-top)) 22px 0}
+.wm{font-family:"Cormorant Garamond",serif;font-size:24px;font-weight:600;letter-spacing:.03em;display:flex;align-items:center;gap:10px}
+.wm::before{content:"";width:7px;height:7px;border-radius:50%;background:#fff}
+.jp{font-size:12px;letter-spacing:.24em;color:var(--soft);font-family:"Hiragino Mincho ProN","Noto Serif KR",serif}
 
-/* 프로필 */
-.pro{padding:0 22px;text-align:center;margin-top:-54px;position:relative}
-.av{width:108px;height:108px;margin:0 auto;border-radius:50%;background:#f1ece6;border:4px solid #fff;box-shadow:0 8px 24px rgba(20,20,30,.10);overflow:hidden;position:relative}
-.av img{position:absolute;left:50%;top:6px;width:138px;margin-left:-69px}
-.name{font-size:24px;font-weight:800;margin-top:14px;letter-spacing:-.03em}
-.handle{font-size:14px;color:var(--sub);margin-top:4px;font-weight:500}
-.bio{font-size:15px;line-height:1.6;margin-top:14px;color:#3b3d42}
-.tags{display:flex;justify-content:center;flex-wrap:wrap;gap:6px;margin-top:16px}
-.tags span{font-size:12.5px;font-weight:600;background:var(--soft);border-radius:999px;padding:6px 12px;color:#55585f}
+.hero{position:relative;height:540px;margin-top:-56px}
+.hero .ph{position:absolute;right:-70px;top:20px;width:440px;opacity:.97;filter:saturate(.9);
+ -webkit-mask-image:radial-gradient(62% 58% at 52% 40%,#000 50%,transparent 80%);mask-image:radial-gradient(62% 58% at 52% 40%,#000 50%,transparent 80%)}
+.hero svg.line{position:absolute;left:-70px;top:170px;width:300px;height:300px;opacity:.85}
+.hero .txt{position:absolute;left:22px;right:22px;bottom:14px}
+.hero h1{font-family:"Noto Serif KR",serif;font-weight:500;font-size:44px;line-height:1.24;letter-spacing:-.03em;text-shadow:0 2px 24px rgba(60,60,30,.22)}
+.who{margin-top:16px;font-size:14.5px;color:rgba(255,255,255,.92);text-shadow:0 1px 12px rgba(60,60,30,.2)}
+.who b{font-weight:700;font-size:17px;margin-right:8px}
 
-/* 버튼 */
-.links{display:grid;gap:12px;padding:0 20px;margin-top:28px}
-.btn{position:relative;display:flex;align-items:center;justify-content:center;min-height:64px;padding:14px 64px;border-radius:18px;background:#fff;border:1px solid var(--line);box-shadow:0 2px 10px rgba(20,20,30,.04);color:inherit;text-decoration:none;text-align:center;transition:transform .12s}
-.btn:active{transform:scale(.98)}
-.btn .th{position:absolute;left:10px;top:50%;margin-top:-22px;width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:20px;font-weight:800}
-.btn b{display:block;font-size:15.5px;font-weight:700}
-.btn small{display:block;font-size:12.5px;color:var(--sub);margin-top:3px;font-weight:500}
-.btn .ar{position:absolute;right:18px;top:50%;margin-top:-8px;width:16px;height:16px;color:#c3c5cb}
-.k .th{background:linear-gradient(135deg,#ffe1d6,#ffc9b8);color:#c2553a}
-.j .th{background:linear-gradient(135deg,#e6e1ff,#cfc6ff);color:#5b4bd1}
-.th{font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",Pretendard,sans-serif}
-.f .th{background:linear-gradient(135deg,#d6f3ea,#b8e6d6);color:#2f8a6c}
-.i .th{background:linear-gradient(135deg,#ffd6e8,#ffd9b8 60%,#e3d6ff)}
-.i .th svg{width:22px;height:22px;color:#2a2a30}
-.sec{font-size:12px;font-weight:700;color:var(--sub);letter-spacing:.06em;padding:0 24px;margin:30px 0 -14px}
-.foot{text-align:center;font-size:11.5px;color:#b5b7bd;margin-top:34px;letter-spacing:.02em}
+.intro{padding:8px 22px 0;font-size:14px;line-height:1.7;color:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.chips span{font-size:11.5px;font-weight:600;letter-spacing:.1em;border:1px solid rgba(255,255,255,.6);border-radius:999px;padding:7px 13px}
+
+.label{display:flex;align-items:center;gap:12px;padding:0 22px;margin:34px 0 14px;font-size:11.5px;font-weight:600;letter-spacing:.28em}
+.label::after{content:"";flex:1;height:1px;background:rgba(255,255,255,.4)}
+.links{display:grid;gap:12px;padding:0 18px}
+.btn{position:relative;display:block;border-radius:999px;padding:17px 58px 17px 26px;background:var(--sage);color:#fff;text-decoration:none;box-shadow:0 10px 30px rgba(50,70,50,.16);transition:transform .15s,background .15s}
+.btn:active{transform:scale(.98);background:var(--sage-d)}
+.btn b{display:block;font-size:16px;font-weight:700}
+.btn small{display:block;font-size:11.5px;font-weight:600;letter-spacing:.08em;color:rgba(255,255,255,.82);margin-top:4px}
+.btn::after{content:"";position:absolute;right:26px;top:50%;width:7px;height:7px;margin-top:-3.5px;border-radius:50%;background:#fff}
+.btn.glass{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.5);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+
+.quote{margin:52px 22px 0;text-align:center}
+.quote .dot{width:14px;height:14px;border-radius:50%;background:#fff;margin:0 auto 20px}
+.quote p{font-family:"Noto Serif KR",serif;font-size:21px;line-height:1.6;font-weight:500}
+.foot{text-align:center;font-family:"Cormorant Garamond",serif;font-size:15px;letter-spacing:.06em;color:rgba(255,255,255,.75);margin-top:44px}
 </style>
 </head>
 <body>
 <main class="wrap">
 
- <header class="cover" aria-hidden="true">
-  <div class="wm">macoto<span>japanese</span></div>
-  <div class="kana">まこと</div>
+ <header class="bar">
+  <div class="wm">macoto—japanese</div>
+  <div class="jp">日本語講師</div>
  </header>
 
- <section class="pro">
-  <div class="av"><img src="profile.png" alt="장호진 선생님"></div>
-  <h1 class="name">장호진</h1>
-  <p class="handle">일본어 강사 · 日本語講師</p>
-  <p class="bio">외우기 전에, 이해부터.<br>히라가나부터 JLPT까지 함께 갑니다.</p>
-  <div class="tags"><span>기초 일본어</span><span>JLPT N4·N3</span><span>YBM 신촌</span></div>
+ <section class="hero">
+  <img class="ph" src="profile.jpg" alt="장호진 선생님">
+  <svg class="line" viewBox="0 0 300 300" fill="none" aria-hidden="true"><path d="M220 6 C120 30 40 110 20 220 C14 250 8 270 0 290" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/><path d="M232 18 C136 44 62 118 42 224 C36 256 28 276 18 300" stroke="#fff" stroke-opacity=".5" stroke-width="1" stroke-linecap="round"/></svg>
+  <div class="txt">
+   <h1>외우기 전에,<br>이해부터.</h1>
+   <p class="who"><b>장호진</b>일본어 강사 · YBM 신촌</p>
+  </div>
  </section>
 
- <p class="sec">CLASS</p>
+ <div class="intro">
+  히라가나부터 JLPT까지, 내 속도에 맞춰 함께 갑니다.
+  <div class="chips"><span>기초 일본어</span><span>JLPT N4·N3</span><span>YBM 신촌</span></div>
+ </div>
+
+ <p class="label">CLASS</p>
  <nav class="links" aria-label="수강 신청">
-  <a class="btn k" href="https://www.ybmedu.com/sinchon/scjp/1132671" target="_blank" rel="noopener">
-   <span class="th">あ</span>
-   <span><b>기초 일본어 수강 신청</b><small>히라가나부터 · 기초 1~4단계</small></span>
-   <svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
-  </a>
-  <a class="btn f" href="https://www.ybmedu.com/sinchon/scjpfast/1132671" target="_blank" rel="noopener">
-   <span class="th">速</span>
-   <span><b>기초 일본어 속성</b><small>두 달 만에 기초부터 실전 회화까지</small></span>
-   <svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
-  </a>
-  <a class="btn j" href="https://www.ybmedu.com/sinchon/scjlpt/1132530" target="_blank" rel="noopener">
-   <span class="th">眞</span>
-   <span><b>JLPT 수강 신청</b><small>眞 JLPT · N4·N3</small></span>
-   <svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
-  </a>
+  <a class="btn" href="https://www.ybmedu.com/sinchon/scjp/1132671" target="_blank" rel="noopener"><b>기초 일본어 수강 신청</b><small>히라가나부터 · 기초 1~4단계</small></a>
+  <a class="btn" href="https://www.ybmedu.com/sinchon/scjpfast/1132671" target="_blank" rel="noopener"><b>기초 일본어 속성</b><small>두 달 만에 기초부터 실전 회화까지</small></a>
+  <a class="btn" href="https://www.ybmedu.com/sinchon/scjlpt/1132530" target="_blank" rel="noopener"><b>JLPT 수강 신청</b><small>眞 JLPT · N4·N3</small></a>
  </nav>
+
+ <section class="quote">
+  <div class="dot"></div>
+  <p>처음이라 걱정되는 일본어,<br>따라오기만 하면<br>어느새 늘어 있습니다.</p>
+ </section>
 
  <p class="foot">© macoto japanese</p>
 </main>
